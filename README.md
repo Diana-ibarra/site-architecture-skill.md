@@ -1,0 +1,1 @@
+# site-architecture-skill.md
